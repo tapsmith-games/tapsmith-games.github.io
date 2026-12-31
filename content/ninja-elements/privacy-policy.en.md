@@ -20,6 +20,7 @@ This policy explains what data the game **Ninja Elements: Idle RPG** ("the game"
 | Moderation records: an account block or a chat ban, its reason and end date | To protect players from rule violations |
 | Clan chat messages you send | To show them to your clan |
 | Reports you send about other players (the reason and, for a chat message, a copy of its text), reports other players send about you, and the players you hide | To moderate the chat and protect players; messages of players you hide are not shown to you |
+| Your Google account number (an identifier made of digits) — **only if you choose "Sign in with Google"** | To return your game account to you on a new phone or after reinstalling the game |
 | Email address — **only if you enter it**; it is not verified and not used for marketing | To contact you about your account if you ask us to |
 | Which version of these terms you accepted and when, and your confirmation that you are 13 or older | To prove consent and ask again when the terms change |
 | IP address — **not stored in our database**; used only in server memory | To protect the game from bots and abuse, and to determine your country (using a local table on our server; the address is not sent to any other service) |
@@ -33,6 +34,7 @@ Game reminders (for example "your offline rewards are full") are scheduled by th
 The following Google services collect data under their own privacy policies:
 
 - **Google AdMob** (rewarded ads you choose to watch) — advertising ID, device information and approximate location derived from IP address, to show and measure ads. In the EEA, the UK and Switzerland we ask for your consent before ads are personalised. You can reset or delete your advertising ID in your device settings. See [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
+- **Sign in with Google** (only if you choose it) — Google confirms your sign-in to our server. The confirmation may contain your email address, name and picture; we use only the account number and do not store the rest. See the [Google Privacy Policy](https://policies.google.com/privacy).
 - **Google Play Billing** — handles payments for in-app purchases. We receive only the order number and purchase token to confirm the purchase; we never see your card or payment details. See the [Google Privacy Policy](https://policies.google.com/privacy).
 
 We do not collect your precise location (only your country, see above), contacts, photos, files or microphone recordings.
@@ -42,7 +44,7 @@ We do not collect your precise location (only your country, see above), contacts
 We do not sell your data. We share it only with service providers that help us run the game:
 
 - Railway (hosting of our game server and database);
-- Google (Google Play, AdMob) as described above.
+- Google (Google Play, AdMob, Sign in with Google) as described above.
 
 Other players can see your in-game name, avatar, frame, hero appearance, rankings and clan chat messages. We may disclose data if required by law.
 

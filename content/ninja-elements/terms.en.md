@@ -10,7 +10,7 @@ You must be at least 13 years old. If you are under the age of majority where yo
 
 ## 2. Your account
 
-The game signs you in automatically on your device. Keep your device secure — whoever uses it can play your account. Progress may be lost if you delete the game or change devices before account linking is available. You may delete your account at any time (see the Privacy Policy).
+The game signs you in automatically on your device. Keep your device secure — whoever uses it can play your account. To keep your progress when you delete the game or change devices, link your account to Google or create a transfer code in the settings; otherwise it may be lost. An account can be open on one device at a time. You may delete your account at any time (see the Privacy Policy).
 
 ## 3. Virtual items and purchases
 

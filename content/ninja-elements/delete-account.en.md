@@ -28,7 +28,7 @@ We may ask a question to make sure the account is yours, and we delete it within
 
 ## What is deleted with the account
 
-Your account, in-game name, avatar, progress (elements, fighters, items, currencies, leagues), quests and achievements, our records of your purchases, statistics, your clan chat messages, reports sent by you or about you, and your list of hidden players.
+Your account, in-game name, avatar, progress (elements, fighters, items, currencies, leagues), quests and achievements, our records of your purchases, the link to your Google account, statistics, your clan chat messages, reports sent by you or about you, and your list of hidden players.
 
 ## What may remain
 
